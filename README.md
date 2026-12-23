@@ -6,7 +6,7 @@ Enter the module, number of teeth, pressure angle and profile shift. The program
 ![screenshot](docs/screenshot.png)
 
 - **One small .exe.** No installation and no internet connection needed. It runs on Windows 10 and 11 out of the box, using the .NET Framework 4 that ships with Windows.
-- **Built-in standards.** Module series follow ISO 54 (series 1 and 2) and the basic rack follows ISO 53 (ha = 1·m, hf = 1.25·m, ρf = 0.38·m). The program also warns about undercut and pointed teeth.
+- **Built-in standards.** Module series follow DIN 780 / ISO 54 (series 1 and 2, 0.2 to 50) and the basic rack follows ISO 53 (ha = 1·m, hf = 1.25·m, ρf = 0.38·m). The program also warns about undercut and pointed teeth.
 - Sister programs: [Metric Thread Profile](https://github.com/kerimkalelioglu/metric-thread-profile) and [Module Worm](https://github.com/kerimkalelioglu/module-worm).
 
 ## Download

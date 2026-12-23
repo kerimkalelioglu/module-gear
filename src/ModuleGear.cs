@@ -20,16 +20,16 @@ using System.Windows.Forms;
 [assembly: System.Reflection.AssemblyTitle("Module Gear")]
 [assembly: System.Reflection.AssemblyProduct("Module Gear")]
 [assembly: System.Reflection.AssemblyCopyright("Copyright (C) 2026 kerimkalelioglu - GPL-3.0")]
-[assembly: System.Reflection.AssemblyVersion("1.0.0.0")]
-[assembly: System.Reflection.AssemblyFileVersion("1.0.0.0")]
+[assembly: System.Reflection.AssemblyVersion("1.1.0.0")]
+[assembly: System.Reflection.AssemblyFileVersion("1.1.0.0")]
 
 namespace ModuleGear
 {
     static class Modules
     {
-        // ISO 54 / DIN 780: series 1 (preferred) and series 2
-        public static readonly double[] Series1 = { 0.5, 0.6, 0.8, 1, 1.25, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10, 12, 16, 20, 25, 32, 40, 50 };
-        public static readonly double[] Series2 = { 0.55, 0.7, 0.9, 1.125, 1.375, 1.75, 2.25, 2.75, 3.5, 4.5, 5.5, 7, 9, 11, 14, 18, 22, 28, 36, 45 };
+        // DIN 780 (ISO 54 extended to small modules): series 1 (preferred) and series 2
+        public static readonly double[] Series1 = { 0.2, 0.25, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.25, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10, 12, 16, 20, 25, 32, 40, 50 };
+        public static readonly double[] Series2 = { 0.22, 0.28, 0.35, 0.45, 0.55, 0.65, 0.75, 0.85, 0.95, 1.125, 1.375, 1.75, 2.25, 2.75, 3.5, 4.5, 5.5, 7, 9, 11, 14, 18, 22, 28, 36, 45 };
     }
 
     static class Inv
@@ -487,7 +487,7 @@ namespace ModuleGear
             if (c.Undercut) { lblInfo.Text = "Undercut!"; lblInfo.ForeColor = Color.Firebrick; }
             else if (c.Pointed) { lblInfo.Text = "Pointed tip!"; lblInfo.ForeColor = Color.Firebrick; }
             else if (!std) { lblInfo.Text = "Non-standard module"; lblInfo.ForeColor = Color.DarkOrange; }
-            else { lblInfo.Text = "ISO 54 module"; lblInfo.ForeColor = Color.DarkGreen; }
+            else { lblInfo.Text = "DIN 780 / ISO 54 module"; lblInfo.ForeColor = Color.DarkGreen; }
 
             Row("m", c.m, "Module");
             RowS("z", c.z.ToString(), "Number of teeth");
